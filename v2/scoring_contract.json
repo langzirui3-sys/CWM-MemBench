@@ -1,0 +1,183 @@
+{
+  "tracks": [
+    {
+      "id": 1,
+      "name": "Static Revisit",
+      "planned": "12 static scenes and 20 held-out loop closures",
+      "cases": [
+        "static_01",
+        "static_02",
+        "static_03",
+        "static_04",
+        "static_05",
+        "static_06",
+        "static_07",
+        "static_08",
+        "static_09",
+        "static_10",
+        "static_11",
+        "static_12",
+        "loop_01",
+        "loop_02",
+        "loop_03",
+        "loop_04",
+        "loop_05",
+        "loop_06",
+        "loop_07",
+        "loop_08",
+        "loop_09",
+        "loop_10",
+        "loop_11",
+        "loop_12",
+        "loop_13",
+        "loop_14",
+        "loop_15",
+        "loop_16",
+        "loop_17",
+        "loop_18",
+        "loop_19",
+        "loop_20",
+        "static_12_180s",
+        "solar.static_04"
+      ],
+      "ready": 5,
+      "historical_only": 29
+    },
+    {
+      "id": 2,
+      "name": "Dynamic Rigid & Ghosting",
+      "planned": "8 rigid + 4 transport + 4 compose",
+      "cases": [
+        "rigid_01",
+        "rigid_02",
+        "rigid_03",
+        "rigid_04",
+        "rigid_05",
+        "rigid_06",
+        "rigid_07",
+        "rigid_08",
+        "transport_01",
+        "transport_02",
+        "transport_03",
+        "transport_04",
+        "compose_01",
+        "compose_02",
+        "compose_03",
+        "compose_04",
+        "solar.rigid_01",
+        "solar.rigid_02"
+      ],
+      "ready": 12,
+      "historical_only": 6
+    },
+    {
+      "id": 3,
+      "name": "Off-Screen State Edit",
+      "planned": "4 state edits plus PROWBench candidates",
+      "cases": [
+        "state_01",
+        "state_02",
+        "state_03",
+        "state_04",
+        "solar.state_01"
+      ],
+      "ready": 2,
+      "historical_only": 3
+    },
+    {
+      "id": 4,
+      "name": "Retrieval Stress",
+      "planned": "office_01, atrium, two degraded geometry scenes, B1/B2",
+      "cases": [
+        "retrieval.office_01",
+        "retrieval.atrium",
+        "retrieval.rigid_01",
+        "retrieval.state_01",
+        "retrieval.static_04_degraded_geo",
+        "retrieval.office_02_degraded_geo",
+        "stress.B1_20cm_6deg.rigid_01",
+        "stress.B1_10cm_3deg.static_04",
+        "stress.B1_20cm_6deg.static_04",
+        "stress.B1_30cm_10deg.static_04",
+        "stress.B1_10cm_3deg.rigid_01",
+        "stress.B1_10cm_3deg.rigid_02",
+        "stress.B1_10cm_3deg.tartan_office_01",
+        "stress.B1_20cm_6deg.rigid_02",
+        "stress.B1_20cm_6deg.tartan_office_01",
+        "stress.B1_30cm_10deg.rigid_01",
+        "stress.B1_30cm_10deg.rigid_02",
+        "stress.B1_30cm_10deg.tartan_office_01",
+        "stress.B2_2x.rigid_02",
+        "stress.B2_2x.state_01",
+        "stress.B2_2x.tartan_office_01",
+        "stress.B2_4x.rigid_02",
+        "stress.B2_4x.state_01",
+        "stress.B2_4x.tartan_office_01"
+      ],
+      "ready": 19,
+      "historical_only": 5
+    },
+    {
+      "id": 5,
+      "name": "Stationary Jitter & Exposure",
+      "planned": "22 stationary Plaza pairs and 60 s static stress",
+      "cases": [
+        "solar.static_04",
+        "solar.state_01"
+      ],
+      "ready": 2,
+      "historical_only": 0
+    },
+    {
+      "id": 6,
+      "name": "Open-World Zero-Shot",
+      "planned": "TartanAir V1/V2 18 protocol sequences across 16 environments, plus VKITTI2",
+      "cases": [
+        "vkitti_vehicle_01",
+        "tartan.native.Rome",
+        "tartan.native.OldTownSummer",
+        "tartan.native.SoulCity",
+        "tartan.native.HongKong",
+        "tartan.native.OldScandinavia",
+        "tartan.native.office2",
+        "tartan.native.SeasideTown",
+        "tartan.native.AncientTowns",
+        "tartan.native.AmusementPark",
+        "tartan.native.ModernCityDowntown",
+        "tartan.native.abandonedfactory_night",
+        "tartan.native.JapaneseAlley",
+        "tartan.gimbal.ArchVizTinyHouseDay",
+        "tartan.gimbal.ModularNeighborhoodIntExt",
+        "tartan.gimbal.House",
+        "tartan.gimbal.SeasideTown",
+        "tartan.gimbal.AncientTowns",
+        "tartan.gimbal.SeasonalForestSpring"
+      ],
+      "ready": 18,
+      "historical_only": 1
+    }
+  ],
+  "weight_root": "/mnt/dataset/models/WaveRender/solar_fusion_free_2h_runtime/job_deps/eval_weights",
+  "metric_assets": [
+    {
+      "path": "/mnt/dataset/models/WaveRender/solar_fusion_free_2h_runtime/job_deps/eval_weights/alexnet-owt-7be5be79.pth",
+      "sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+      "bytes": 244408911
+    },
+    {
+      "path": "/mnt/dataset/models/WaveRender/solar_fusion_free_2h_runtime/job_deps/eval_weights/lpips-v0.1-alex.pth",
+      "sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+      "bytes": 6009
+    },
+    {
+      "path": "/mnt/dataset/models/WaveRender/solar_fusion_free_2h_runtime/job_deps/eval_weights/dinov2-small/model.safetensors",
+      "sha256": "ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1",
+      "bytes": 88249960
+    },
+    {
+      "path": "/mnt/dataset/models/WaveRender/solar_fusion_free_2h_runtime/job_deps/eval_weights/dinov2-small/config.json",
+      "sha256": "1809f83e3bdb1609a501a610ad4a742f4fd8ae44d72ca4aa0df52d1f2ac8628d",
+      "bytes": 547
+    }
+  ]
+}
